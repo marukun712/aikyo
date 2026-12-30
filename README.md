@@ -1,13 +1,8 @@
 # aikyo
 
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/marukun712/aikyo)  
 [日本語](./README-ja.md) | [**English**](./README.md)  
 
 **aikyo is a framework for building interconnected AI companions.**
-
-Join our Discord server!
-
-<https://discord.gg/JxAVZkQdDX>
 
 ## Features
 
